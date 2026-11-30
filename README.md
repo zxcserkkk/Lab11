@@ -19,7 +19,7 @@
 11. Конец.
 
 ## Блок-схема
-![Блок-схема]([ссылка](https://github.com/zxcserkkk/Lab11/blob/master/blok-shema11.png)
+![Блок-схема](https://github.com/zxcserkkk/Lab11/blob/master/blok-shema11.png)
 
 ## Код
 
